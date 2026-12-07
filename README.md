@@ -1,4 +1,4 @@
-# 0/1 Knapsack Problem: Comparative Study (Simulated Annealing vs. Greedy)
+# 0/1 Knapsack Problem: Simulated Annealing vs. Greedy
 
 ## Overview
 A comparative experimental study between two approaches for solving the 0/1 Knapsack Problem in modular Python (without OOP):
