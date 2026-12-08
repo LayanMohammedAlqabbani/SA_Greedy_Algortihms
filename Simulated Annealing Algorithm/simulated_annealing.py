@@ -32,10 +32,10 @@ def simulated_annealing(  # Defines the simulated annealing algorithm.
     capacity,  # Represents the maximum allowed weight.
     neighbor_operator,  # Specifies which function is used to create a new solution.
     seed,  # Controls the random numbers so runs can be repeated.
-    initial_temperature=1000.0,  # Sets the default starting temperature.
+    initial_temperature=500.0,  # Sets the default starting temperature.
     final_temperature=0.01,  # Sets the default stopping temperature.
-    cooling_rate=0.95,  # Sets the default cooling rate.
-    iterations_per_temperature=300,  # Sets the default number of attempts at each temperature.
+    cooling_rate=0.90,  # Sets the default cooling rate.
+    iterations_per_temperature=50,  # Sets the default number of attempts at each temperature.
 ):
     rng = np.random.default_rng(seed)  # Creates a random number generator using the given seed.
 
