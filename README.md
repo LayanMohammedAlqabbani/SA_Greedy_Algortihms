@@ -26,7 +26,7 @@ Run each algorithm from the root directory:
 
 ```bash
 # Run Algorithm A (Simulated Annealing)
-python main_sa.py
+python main.py
 
 # Run Algorithm B (Greedy)
 python main_greedy.py
