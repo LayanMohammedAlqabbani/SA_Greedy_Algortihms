@@ -7,7 +7,7 @@ A comparative experimental study between two approaches for solving the 0/1 Knap
 
 ## Project Structure
 - `data_loader.py`: Parses benchmark files and extracts item count (n), capacity (C), and item attributes (`id`, `value`, `weight`, `ratio`).
-- `sa_algorithm.py`: Core Simulated Annealing implementation (neighbor generation, cooling schedule, evaluation, and constraint handling).
+- `simulated_annealing.py`: Core Simulated Annealing implementation (neighbor generation, cooling schedule, evaluation, and constraint handling).
 - `greedy_algorithm.py`: Core Greedy solver (`run_greedy_knapsack`) and independent constraint verification (`check_solution`).
 - `main.py`: Entry point for Algorithm A across multiple independent runs.
 - `main2.py`: Entry point for Algorithm B (single deterministic run).
